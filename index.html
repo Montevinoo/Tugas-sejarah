@@ -1,0 +1,459 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Agresi Militer Belanda II (Operatie Kraai) | Pameran Virtual</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,400;1,600&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<script src="https://unpkg.com/@phosphor-icons/web"></script>
+<style>
+:root{--bg:#0F0E0D;--ch:#181614;--sl:#24211E;--pa:#F4F1EA;--gold:#C5A059;--gl:#DFC183;--cr:#8B2626;--mu:#A39B90;--bd:rgba(197,160,89,.22)}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--pa);font-family:'Plus Jakarta Sans',system-ui,sans-serif;line-height:1.75;overflow-x:hidden;background-image:radial-gradient(rgba(197,160,89,.06) 1px,transparent 0);background-size:32px 32px}
+.wrap{width:92%;max-width:1180px;margin:auto}
+h1,h2,h3,h4,.serif{font-family:'Playfair Display',Georgia,serif}
+p{color:var(--mu);margin-bottom:14px}
+strong{color:var(--pa)}
+em.g{color:var(--gold);font-style:italic}
+ul{padding-left:22px;color:var(--mu)}li{margin-bottom:8px}li::marker{color:var(--gold)}
+section[id]{scroll-margin-top:5rem}
+
+/* HEADER */
+header.top{position:fixed;top:0;left:0;right:0;z-index:40;height:80px;background:rgba(15,14,13,.92);backdrop-filter:blur(10px);border-bottom:1px solid var(--bd)}
+.bar{height:80px;display:flex;align-items:center;justify-content:space-between;gap:14px}
+.brand{display:flex;align-items:center;gap:12px;text-decoration:none;color:var(--pa)}
+.brand i{width:36px;height:36px;border:1px solid var(--gold);border-radius:50%;display:flex;align-items:center;justify-content:center;color:var(--gold)}
+.brand small{display:block;font-size:10px;letter-spacing:.22em;text-transform:uppercase;color:var(--gold);font-weight:600;line-height:1.3}
+.brand b{font-family:'Playfair Display',serif;font-size:17px}
+.nav{display:flex;gap:18px;font-size:11px;text-transform:uppercase;letter-spacing:.14em}
+.nav a{color:var(--mu);text-decoration:none;padding:8px 0;transition:.3s}.nav a:hover{color:var(--gold)}
+.right{display:flex;align-items:center;gap:10px;position:relative}
+.ibtn{display:none;padding:9px 11px;background:none;border:1px solid var(--bd);border-radius:10px;color:var(--pa);cursor:pointer;font-size:18px}
+.pbtn{display:flex;align-items:center;gap:10px;padding:4px 14px 4px 4px;background:var(--ch);border:1px solid var(--bd);border-radius:40px;color:var(--pa);cursor:pointer;font:600 12px 'Plus Jakarta Sans',sans-serif}
+.pbtn:hover,.pbtn[aria-expanded=true]{border-color:var(--gold)}
+.av{width:34px;height:34px;border-radius:50%;object-fit:cover;border:1px solid var(--gold);background:var(--sl)}
+.pop{display:none;position:absolute;top:58px;right:0;width:300px;max-width:calc(100vw - 24px);background:var(--ch);border:1px solid var(--gold);border-radius:16px;padding:24px;text-align:center;box-shadow:0 25px 50px -12px rgba(0,0,0,.8)}
+.pop.open{display:block}
+.pop .av{width:92px;height:92px;border-width:2px;margin-bottom:12px}
+.pop h4{font-size:20px}
+.pop .sem{display:inline-block;margin:6px 0 16px;padding:3px 14px;border:1px solid var(--bd);border-radius:20px;font-size:12px;color:var(--gl)}
+.pop label{display:block;text-align:left;font-size:10px;letter-spacing:.2em;text-transform:uppercase;color:var(--gold);margin-bottom:6px;font-weight:600}
+.pop input{width:100%;padding:10px 12px;background:var(--bg);border:1px solid var(--bd);border-radius:8px;color:var(--pa);font-size:12px;outline:none}
+.pop input:focus{border-color:var(--gold)}
+.pop .row{display:flex;gap:8px;margin-top:10px}
+.pop button.b{flex:1;padding:9px;border-radius:8px;font:600 11px 'Plus Jakarta Sans',sans-serif;letter-spacing:.1em;text-transform:uppercase;cursor:pointer;border:1px solid var(--gold);background:var(--gold);color:var(--bg)}
+.pop button.b.o{background:none;color:var(--gold)}
+.pop .msg{min-height:18px;margin:8px 0 0;font-size:11px;text-align:left;color:var(--gl)}
+
+/* HERO */
+.hero{min-height:100vh;display:flex;align-items:center;padding:110px 0 60px;border-bottom:1px solid var(--bd);background:radial-gradient(circle at 50% 0%,rgba(197,160,89,.15),transparent 65%)}
+.hgrid{display:grid;grid-template-columns:7fr 5fr;gap:56px;align-items:center}
+.tag{display:inline-flex;align-items:center;gap:10px;padding:6px 14px;border:1px solid var(--bd);border-radius:30px;background:rgba(36,33,30,.8);font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:var(--gl);margin-bottom:22px}
+.tag span{width:8px;height:8px;border-radius:50%;background:var(--cr);animation:pl 1.6s infinite}
+@keyframes pl{50%{opacity:.3}}
+.hero h1{font-size:clamp(34px,5.4vw,62px);line-height:1.13;margin-bottom:22px}
+.hero h1 em{color:var(--gold);font-weight:400}
+.hero .lead{font-size:18px;font-weight:300;max-width:640px}
+.meta{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin:26px 0;padding:16px 0;border-top:1px solid var(--bd);border-bottom:1px solid var(--bd);max-width:660px}
+.meta small{display:block;font-size:10px;letter-spacing:.2em;text-transform:uppercase;color:var(--mu)}
+.meta b{font-family:'Playfair Display',serif;font-size:16px}
+.btns{display:flex;flex-wrap:wrap;gap:14px}
+.btn{display:inline-flex;align-items:center;gap:10px;padding:13px 24px;border-radius:9px;font-size:12px;font-weight:600;letter-spacing:.16em;text-transform:uppercase;text-decoration:none;border:1px solid var(--bd);color:var(--pa);transition:.3s}
+.btn.f{background:var(--gold);color:var(--bg);border-color:var(--gold)}.btn.f:hover{background:var(--gl)}.btn:hover{border-color:var(--gold)}
+
+/* FIGURES */
+.fig{background:var(--ch);padding:12px;border:1px solid var(--bd);border-radius:12px;cursor:zoom-in;transition:.4s;margin:22px 0}
+.fig:hover{border-color:var(--gold);transform:translateY(-4px)}
+.fig .ph{overflow:hidden;border-radius:8px;background:var(--bg);aspect-ratio:16/9}
+.fig.sq .ph{aspect-ratio:4/3}
+.fig img{width:100%;height:100%;object-fit:cover;display:block;filter:grayscale(100%) contrast(1.08) sepia(12%);transition:.6s}
+.fig:hover img{filter:grayscale(30%) sepia(8%);transform:scale(1.03)}
+.fig figcaption{padding:12px 6px 2px;font-size:12px;color:var(--mu)}
+.fig figcaption b{display:block;font-size:10px;letter-spacing:.2em;text-transform:uppercase;color:var(--gold);margin-bottom:3px}
+
+/* SECTIONS */
+.sec{padding:90px 0;border-bottom:1px solid var(--bd)}
+.sec.alt{background:rgba(24,22,20,.55)}
+.eyebrow{display:flex;align-items:center;gap:12px;font-size:12px;letter-spacing:.24em;text-transform:uppercase;color:var(--gold);font-weight:600;margin-bottom:10px}
+.eyebrow::after{content:"";width:48px;height:1px;background:rgba(197,160,89,.5)}
+h2{font-size:clamp(28px,4.2vw,48px);line-height:1.2;margin-bottom:18px}
+h2 em{color:var(--gold);font-weight:400}
+.intro{max-width:760px;font-size:17px;margin-bottom:44px}
+.grid{display:grid;gap:20px}
+.g2{grid-template-columns:repeat(2,1fr)}.g3{grid-template-columns:repeat(3,1fr)}.g4{grid-template-columns:repeat(4,1fr)}
+.card{background:var(--ch);border:1px solid var(--bd);border-radius:16px;padding:26px;transition:.3s;box-shadow:0 10px 30px -5px rgba(0,0,0,.45)}
+.card:hover{border-color:rgba(197,160,89,.6)}
+.card h3{font-size:21px;margin-bottom:10px}
+.card h3 i{color:var(--gold);margin-right:8px}
+.card h5{font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:var(--gold);margin:16px 0 8px}
+.card>*:last-child{margin-bottom:0}
+.stack{display:flex;flex-direction:column;gap:20px}
+.info small{display:block;font-size:10px;letter-spacing:.2em;text-transform:uppercase;color:var(--gold)}
+.info b{font-family:'Playfair Display',serif;font-size:18px;color:var(--gl);line-height:1.35;display:block;margin-top:4px}
+.num{display:flex;gap:18px}.num>span{font-family:'Playfair Display',serif;font-size:32px;font-weight:700;color:rgba(197,160,89,.75)}
+.hl{background:var(--sl);border-left:4px solid var(--gold);border-radius:8px;padding:20px 22px;margin:22px 0}
+.hl p{margin:0}
+.split{display:grid;grid-template-columns:1fr 1fr;gap:28px;align-items:center}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:44px}
+.stats div{text-align:center;padding:22px 10px;border:1px solid var(--bd);border-radius:14px;background:var(--ch)}
+.stats b{display:block;font-family:'Playfair Display',serif;font-size:30px;color:var(--gold)}
+.stats span{font-size:12px;color:var(--mu)}
+
+/* TIMELINE */
+.tl{position:relative;margin-left:8px;padding-left:34px;border-left:1px solid rgba(197,160,89,.35)}
+.tl li{list-style:none;position:relative;padding-bottom:34px;margin:0}
+.tl li::before{content:"";position:absolute;left:-42px;top:7px;width:14px;height:14px;border-radius:50%;background:var(--gold);box-shadow:0 0 12px rgba(197,160,89,.4)}
+.tl li.r::before{background:var(--cr)}
+.tl time{font-size:12px;letter-spacing:.2em;text-transform:uppercase;color:var(--gold);font-weight:600}
+.tl h3{font-size:21px;margin:2px 0 6px}
+.tl p{max-width:820px;margin:0}
+
+/* PEOPLE */
+.pp small{font-size:10px;letter-spacing:.2em;text-transform:uppercase;color:var(--gold)}
+.pp.cr small{color:#c25a5a}.pp.cr{border-color:rgba(139,38,38,.5)}
+.pp h3{font-size:19px;margin:4px 0 8px}.pp p{font-size:13px}
+
+footer{padding:36px 0;text-align:center;font-size:12px;color:var(--mu)}
+footer strong{color:var(--gold)}
+
+/* LIGHTBOX */
+#lb{display:none;position:fixed;inset:0;z-index:60;background:rgba(0,0,0,.92);align-items:center;justify-content:center;padding:16px}
+#lb.open{display:flex}
+#lb figure{max-width:960px;width:100%}
+#lb img{width:100%;max-height:78vh;object-fit:contain;border-radius:8px}
+#lb figcaption{text-align:center;margin-top:12px;font-size:13px;color:var(--mu)}
+#lbx{position:absolute;top:16px;right:16px;width:44px;height:44px;border-radius:50%;border:1px solid var(--bd);background:none;color:var(--pa);font-size:20px;cursor:pointer}
+
+@media(max-width:1100px){
+.nav{display:none;position:absolute;top:80px;left:0;right:0;flex-direction:column;gap:2px;padding:14px 4%;background:var(--ch);border-bottom:1px solid var(--bd)}
+.nav.open{display:flex}.nav a{padding:10px 0;font-size:12px}
+.ibtn{display:block}
+}
+@media(max-width:900px){
+.hgrid,.split,.g2,.g3{grid-template-columns:1fr}.g4{grid-template-columns:repeat(2,1fr)}
+.stats{grid-template-columns:repeat(2,1fr)}.meta{grid-template-columns:1fr}
+.sec{padding:64px 0}.brand small{display:none}
+}
+@media(max-width:520px){.pbtn .nm{display:none}.pbtn{padding:4px}.g4{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+
+<header class="top">
+<div class="wrap bar">
+<a href="#beranda" class="brand"><i class="ph ph-columns"></i><span><small>Arsip Nasional &bull; 1948–1949</small><b>Galeri Sejarah RI</b></span></a>
+<nav class="nav" id="nav">
+<a href="#profil">Profil</a><a href="#latar">Latar Belakang</a><a href="#diplomasi">Diplomasi</a><a href="#fisik">Perang Fisik</a><a href="#kronologi">Kronologi</a><a href="#tokoh">Tokoh</a><a href="#dampak">Dampak</a><a href="#referensi">Referensi</a>
+</nav>
+<div class="right">
+<button class="pbtn" id="pbtn" type="button" aria-haspopup="true" aria-expanded="false" aria-controls="pop">
+<img class="av" id="av-s" alt="Foto profil"><span class="nm" id="nm-s"></span>
+</button>
+<button class="ibtn" id="mbtn" type="button" aria-label="Buka menu" aria-expanded="false"><i class="ph ph-list"></i></button>
+<div class="pop" id="pop" role="dialog" aria-label="Profil saya">
+<img class="av" id="av-l" alt="Foto profil">
+<h4 id="nm-l"></h4>
+<span class="sem" id="sm-l"></span>
+<label for="purl">Link foto profil</label>
+<input id="purl" type="url" placeholder="https://contoh.com/fotoku.jpg" autocomplete="off">
+<div class="row"><button class="b" id="papply" type="button">Terapkan</button><button class="b o" id="preset" type="button">Reset</button></div>
+<p class="msg" id="pmsg"></p>
+</div>
+</div>
+</div>
+</header>
+
+<main>
+<!-- HERO -->
+<section id="beranda" class="hero">
+<div class="wrap hgrid">
+<div>
+<div class="tag"><span></span>Pameran Khusus &bull; 19 Desember 1948 – 27 Desember 1949</div>
+<h1>Agresi Militer Belanda II: <em>Operatie Kraai</em> &amp; Bertahannya Kedaulatan</h1>
+<p class="lead">Ketika ibu kota Yogyakarta jatuh dan para pemimpin puncak Republik ditawan, eksistensi Indonesia dipertaruhkan di dua palagan: meja diplomasi internasional dan perang gerilya semesta di pedalaman Jawa serta Sumatra.</p>
+<div class="meta">
+<div><small>Sandi Operasi</small><b>Operasi Gagak</b></div>
+<div><small>Episentrum</small><b>Yogyakarta &amp; Bukittinggi</b></div>
+<div><small>Titik Balik</small><b style="color:var(--gold)">1 Maret &amp; Roem-Royen</b></div>
+</div>
+<div class="btns"><a class="btn f" href="#profil">Mulai Tur Pameran <i class="ph ph-arrow-down-right"></i></a><a class="btn" href="#tokoh"><i class="ph ph-users-three" style="color:var(--gold)"></i>Direktori Tokoh</a></div>
+</div>
+<figure class="fig sq" data-lb tabindex="0" role="button" aria-label="Perbesar foto" style="margin:0">
+<div class="ph"><img class="hi" src="https://commons.wikimedia.org/wiki/Special:FilePath/Mohammad_Hatta_abducted_by_Dutch_soldiers_in_the_second_Politionele_actie_-_21_December_1948.png" alt="Mohammad Hatta saat ditawan tentara Belanda, 21 Desember 1948"></div>
+<figcaption><b>Artefak 01 &bull; 21 Desember 1948</b>Wakil Presiden Drs. Mohammad Hatta saat ditawan tentara Belanda di Yogyakarta dalam Agresi Militer Belanda II.</figcaption>
+</figure>
+</div>
+</section>
+
+<!-- I. PROFIL -->
+<section id="profil" class="sec">
+<div class="wrap">
+<div class="eyebrow">Ruang Pamer I &bull; Identitas Peristiwa</div>
+<h2>Profil <em>Agresi Militer Belanda II</em></h2>
+<p class="intro">Agresi Militer Belanda II merupakan operasi militer yang dilancarkan Belanda terhadap Republik Indonesia pada 19 Desember 1948. Peristiwa ini menjadi salah satu ujian terberat dalam perjuangan mempertahankan kemerdekaan setelah Proklamasi 17 Agustus 1945. Di Belanda, operasi ini disebut <em>Tweede Politionele Actie</em> (Aksi Polisionil Kedua).</p>
+<div class="grid g3">
+<div class="card info"><small>Nama Peristiwa</small><b>Agresi Militer Belanda II</b></div>
+<div class="card info"><small>Sandi Operasi</small><b>Operatie Kraai (Operasi Gagak)</b></div>
+<div class="card info"><small>Tanggal Dimulai</small><b>19 Desember 1948</b></div>
+<div class="card info"><small>Lokasi Utama</small><b>Yogyakarta, ibu kota RI saat itu</b></div>
+<div class="card info"><small>Pihak Terlibat</small><b>Republik Indonesia dan Belanda</b></div>
+<div class="card info"><small>Tokoh Militer Indonesia</small><b>Jenderal Sudirman</b></div>
+<div class="card info"><small>Komandan Belanda</small><b>Letjen S.H. Spoor</b></div>
+<div class="card info"><small>Pemimpin Ditawan</small><b>Soekarno, Hatta, dan sejumlah menteri</b></div>
+<div class="card info"><small>Akhir Perjuangan</small><b>Pengakuan kedaulatan, 27 Desember 1949</b></div>
+</div>
+<figure class="fig" data-lb tabindex="0" role="button">
+<div class="ph"><img class="hi" src="https://cdn2.picryl.com/photo/1948/12/19/presentatie-van-gevangen-genomen-republikeinse-leiders-en-medewerkers-op-het-fa179c-1024.jpg" alt="Penangkapan pemimpin Republik Indonesia"></div>
+<figcaption><b>Artefak 02 &bull; 19 Desember 1948</b>Dokumentasi historis penangkapan pemimpin Republik Indonesia. Sumber foto: Picryl.</figcaption>
+</figure>
+<div class="hl"><p><strong>Hal penting:</strong> Meskipun Belanda berhasil menduduki Yogyakarta dan menawan sejumlah pemimpin Republik, keberadaan negara Indonesia tidak berakhir. Pemerintahan tetap dilanjutkan melalui Pemerintahan Darurat Republik Indonesia (PDRI) di Sumatra, sementara TNI melanjutkan perlawanan secara gerilya.</p></div>
+<div class="stats">
+<div><b>19 Des</b><span>Yogyakarta diserbu</span></div>
+<div><b>1 Mar</b><span>Serangan Umum</span></div>
+<div><b>7 Mei</b><span>Roem-Royen</span></div>
+<div><b>27 Des</b><span>Pengakuan kedaulatan</span></div>
+</div>
+</div>
+</section>
+
+<!-- II. LATAR -->
+<section id="latar" class="sec alt">
+<div class="wrap">
+<div class="eyebrow">Ruang Pamer II &bull; Penyebab Konflik</div>
+<h2>Latar Belakang <em>Terjadinya Perang</em></h2>
+<p class="intro">Setelah proklamasi, Indonesia masih menghadapi usaha Belanda untuk menguasai kembali wilayah bekas Hindia Belanda. Ketidakpuasan terhadap hasil Perundingan Renville serta anggapan bahwa Indonesia melemah pasca-pemberontakan PKI Madiun (September 1948) mendorong Belanda melancarkan serangan kilat.</p>
+<div class="grid g2">
+<div class="stack">
+<div class="card num"><span>01</span><div><h3>Keinginan Belanda Menguasai Indonesia</h3><p>Belanda tidak menerima kemerdekaan Indonesia sepenuhnya dan berusaha membangun kembali kekuasaannya melalui kekuatan militer serta pembentukan negara-negara federal.</p></div></div>
+<div class="card num"><span>02</span><div><h3>Kegagalan Perjanjian Renville</h3><p>Perjanjian Renville (17 Januari 1948) gagal menyelesaikan konflik. Perselisihan soal wilayah dan pelaksanaan kesepakatan terus berlanjut, dan Indonesia kehilangan banyak daerah kantong ekonominya.</p></div></div>
+<div class="card num"><span>03</span><div><h3>Meningkatnya Ketegangan</h3><p>Kedua pihak saling menuduh melanggar kesepakatan. Perundingan menemui jalan buntu sehingga hubungan Indonesia dan Belanda semakin memburuk.</p></div></div>
+<div class="card num"><span>04</span><div><h3>Pengingkaran Sepihak</h3><p>Pada malam <strong>18 Desember 1948</strong>, Wakil Tinggi Mahkota Dr. L.J.M. Beel mengumumkan bahwa Belanda tidak lagi terikat Perjanjian Renville. Keesokan paginya, <strong>19 Desember 1948</strong>, <em class="g">Operatie Kraai</em> dilancarkan.</p></div></div>
+</div>
+<div>
+<figure class="fig" data-lb tabindex="0" role="button" style="margin-top:0">
+<div class="ph"><img class="hi" src="https://img.antarafoto.com/cache/1200x793/1948/12/19/belanda-menduduki-yogyakarta-15tq3-dom.webp" alt="Soekarno dan Hatta pada pendudukan Yogyakarta"></div>
+<figcaption><b>Artefak 03 &bull; 19 Desember 1948</b>Soekarno dan Mohammad Hatta menuju Lapangan Terbang Maguwo setelah Yogyakarta diduduki Belanda. Foto: ANTARA FOTO/IPPHOS.</figcaption>
+</figure>
+<div class="card"><h3><i class="ph ph-airplane-landing"></i>Serangan ke Yogyakarta</h3><p>Pasukan lintas udara Belanda menguasai Lapangan Terbang Maguwo pada pagi 19 Desember 1948, lalu bergerak memasuki kota. Dalam waktu singkat Yogyakarta, yang saat itu menjadi ibu kota Republik, jatuh ke tangan Belanda.</p><p>Soekarno, Hatta, dan sejumlah menteri ditawan lalu diasingkan ke Sumatra dan Bangka.</p></div>
+</div>
+</div>
+<h3 class="serif" style="font-size:26px;margin:46px 0 18px">Tujuan dan Kepentingan <em class="g">Kedua Pihak</em></h3>
+<div class="grid g2">
+<div class="card"><h3>Tujuan Belanda</h3><ul><li>Menghancurkan kedaulatan Republik sebagai negara kesatuan.</li><li>Menangkap pemimpin puncak agar dapat mengklaim bahwa Republik "sudah tidak ada".</li><li>Menghentikan perlawanan militer Republik.</li><li>Membentuk pemerintahan interim federal di bawah kendali Mahkota Belanda.</li></ul></div>
+<div class="card"><h3>Tujuan Indonesia</h3><ul><li>Mempertahankan kemerdekaan yang telah diproklamasikan.</li><li>Menjaga keberlangsungan pemerintahan RI.</li><li>Mempertahankan wilayah Republik.</li><li>Mendapatkan pengakuan kedaulatan internasional.</li></ul></div>
+</div>
+</div>
+</section>
+
+<!-- III. DIPLOMASI -->
+<section id="diplomasi" class="sec">
+<div class="wrap">
+<div class="eyebrow">Ruang Pamer III &bull; Perjuangan Politik</div>
+<h2>Perjuangan <em>Melalui Diplomasi</em></h2>
+<p class="intro">Diplomasi adalah perjuangan melalui perundingan, komunikasi politik, dan hubungan internasional. Meski ibu kota jatuh dan para pemimpinnya ditawan, eksistensi Republik terjaga lewat pemerintahan darurat, tekanan opini dunia, dan serangkaian perundingan yang berujung pada pengakuan kedaulatan.</p>
+<div class="stack">
+<div class="card"><h3><i class="ph ph-buildings"></i>A. Pemerintahan Darurat Republik Indonesia (PDRI)</h3>
+<p>Setelah Soekarno dan Hatta ditawan, ada risiko terhentinya pemerintahan Republik. Sebelum ditawan, keduanya telah memberi mandat kepada <strong>Sjafruddin Prawiranegara</strong> untuk membentuk pemerintahan darurat apabila pemerintah pusat tidak dapat menjalankan tugasnya.</p>
+<p>Pada 22 Desember 1948, PDRI dibentuk di Sumatra Barat (berpusat di sekitar Bukittinggi) dengan Sjafruddin sebagai ketua. PDRI menjaga komunikasi dengan TNI di Jawa dan perwakilan RI di luar negeri.</p>
+<div class="hl"><p><strong>Peran PDRI:</strong> Menjaga kesinambungan pemerintahan dan membuktikan bahwa negara Indonesia tetap ada meskipun ibu kotanya diduduki Belanda. Setelah Roem-Royen, Sjafruddin menyerahkan kembali mandat PDRI pada 13 Juli 1949.</p></div></div>
+
+<div class="card"><h3><i class="ph ph-globe-hemisphere-west"></i>B. Dukungan dan Tekanan Internasional</h3>
+<p>Indonesia membawa persoalan agresi Belanda ke Perserikatan Bangsa-Bangsa. Tindakan Belanda mendapat kecaman luas karena dianggap mengancam perdamaian dunia dan melanggar kesepakatan yang telah dicapai di bawah pengawasan Komisi Tiga Negara.</p>
+<p>Dewan Keamanan PBB mengeluarkan <strong>Resolusi 67 pada 28 Januari 1949</strong>, yang mendorong penghentian permusuhan, pembebasan pemimpin Republik, dan pemulihan pemerintahan RI di Yogyakarta. Amerika Serikat juga menekan Belanda, termasuk lewat ancaman terhadap bantuan ekonominya.</p>
+<p>Pada Januari 1949, sejumlah negara Asia juga bertemu di New Delhi dan menyuarakan dukungan bagi Republik Indonesia.</p></div>
+
+<div class="card"><h3><i class="ph ph-handshake"></i>C. Perjanjian Roem-Royen (7 Mei 1949)</h3>
+<p>Perundingan di bawah pengawasan UNCI ini mempertemukan delegasi Indonesia yang dipimpin <strong>Mohammad Roem</strong> dengan delegasi Belanda yang dipimpin <strong>J.H. van Roijen</strong>.</p>
+<figure class="fig" data-lb tabindex="0" role="button"><div class="ph"><img class="hi" src="https://assets.pikiran-rakyat.com/crop/0x0%3A0x0/750x500/photo/2022/02/09/3348580291.jpg" alt="Penandatanganan Roem-Royen"></div><figcaption><b>Artefak 04 &bull; 7 Mei 1949</b>Dokumentasi Persetujuan Roem-Royen. Sumber foto: Pikiran Rakyat.</figcaption></figure>
+<div class="grid g2"><div><h5>Pernyataan Indonesia</h5><ul><li>Memerintahkan penghentian perang gerilya.</li><li>Bekerja sama memulihkan perdamaian dan keamanan.</li><li>Bersedia menghadiri Konferensi Meja Bundar.</li></ul></div>
+<div><h5>Pernyataan Belanda</h5><ul><li>Menyetujui pemulihan pemerintahan RI di Yogyakarta.</li><li>Membebaskan pemimpin Republik yang ditawan.</li><li>Menyetujui keikutsertaan RI dalam KMB.</li></ul></div></div>
+<div class="hl"><p><strong>Hasil:</strong> Perjanjian ini membuka jalan bagi kembalinya pemerintahan RI ke Yogyakarta dan dilanjutkannya perundingan menuju pengakuan kedaulatan.</p></div></div>
+
+<div class="card"><h3><i class="ph ph-users-three"></i>D. Konferensi Inter-Indonesia (Juli – Agustus 1949)</h3>
+<p>Pertemuan antara Republik Indonesia dan BFO (<em>Bijeenkomst voor Federaal Overleg</em>), kelompok negara federal bentukan Belanda. Tujuannya menyatukan pandangan dan memperkuat posisi bangsa Indonesia sebelum menghadapi Belanda di KMB. Hasilnya, kedua pihak sepakat bahwa Republik Indonesia Serikat (RIS) dibentuk sebagai negara federal.</p></div>
+
+<div class="card"><h3><i class="ph ph-flag"></i>E. Konferensi Meja Bundar (23 Agustus – 2 November 1949)</h3>
+<p>KMB diselenggarakan di Den Haag, melibatkan Republik Indonesia, Belanda, BFO, dan UNCI. Hasil pentingnya:</p>
+<ul><li>Belanda bersedia menyerahkan kedaulatan kepada RIS.</li><li>Penyerahan kedaulatan dilakukan pada <strong>27 Desember 1949</strong>.</li><li>Dibentuk Uni Indonesia-Belanda.</li><li>Masalah Irian Barat belum terselesaikan dan ditunda pembahasannya.</li></ul></div>
+</div>
+</div>
+</section>
+
+<!-- IV. PERANG FISIK -->
+<section id="fisik" class="sec alt">
+<div class="wrap">
+<div class="eyebrow">Ruang Pamer IV &bull; Perjuangan Militer</div>
+<h2>Perjuangan <em>Melalui Perang Fisik</em></h2>
+<p class="intro">Selain diplomasi, bangsa Indonesia melawan secara fisik. Perlawanan dilakukan oleh TNI, laskar perjuangan, dan rakyat yang mendukung kemerdekaan, dengan beralih dari pertahanan garis depan ke perang gerilya semesta.</p>
+<div class="stack">
+<div class="card"><h3><i class="ph ph-tree"></i>A. Perang Gerilya</h3>
+<div class="split"><div>
+<p>Setelah Yogyakarta diduduki, Panglima Besar <strong>Jenderal Sudirman</strong> melanjutkan perjuangan dengan memimpin perang gerilya. Dalam kondisi kesehatan yang buruk, beliau meninggalkan kota dan memimpin pasukan dari pedalaman, kadang ditandu oleh para prajurit dan rakyat.</p>
+<p>Pemerintah Militer dan Wehrkreise (wilayah pertahanan) dibentuk agar setiap daerah dapat bertahan secara mandiri. Perlawanan gerilya membuat Belanda tidak dapat mengklaim bahwa kekuatan militer Indonesia telah hancur.</p></div>
+<figure class="fig" data-lb tabindex="0" role="button" style="margin:0"><div class="ph"><img class="hi" src="https://upload.wikimedia.org/wikipedia/commons/7/7d/Sudirman_resting_with_guerillas%2C_Kota_Jogjakarta_200_Tahun%2C_plate_before_page_65.jpg" alt="Jenderal Sudirman bersama pejuang gerilya"></div><figcaption><b>Artefak 05 &bull; 1948–1949</b>Jenderal Sudirman bersama para pejuang gerilya. Sumber: Wikimedia Commons.</figcaption></figure></div>
+<h5>Peran Perang Gerilya</h5>
+<ul><li>Mempertahankan eksistensi militer Republik Indonesia.</li><li>Menunjukkan bahwa TNI masih aktif melawan.</li><li>Memutus jalur logistik dan komunikasi Belanda.</li><li>Menjaga semangat rakyat dan mendukung posisi diplomasi Indonesia.</li></ul></div>
+
+<div class="card"><h3><i class="ph ph-sword"></i>B. Serangan Umum 1 Maret 1949</h3>
+<p>Operasi militer TNI bersama rakyat terhadap kedudukan Belanda di Yogyakarta, dilancarkan menjelang fajar setelah sirene tanda berakhirnya jam malam. Tujuannya menunjukkan kepada dunia bahwa Republik dan TNI masih memiliki kekuatan.</p>
+<p><strong>Sri Sultan Hamengkubuwono IX</strong> berperan penting dalam mengusulkan serangan. Gagasan itu dikoordinasikan dengan Jenderal Sudirman dan dilaksanakan bersama unsur TNI di bawah komando <strong>Letkol Soeharto</strong>, Komandan Wehrkreise III.</p>
+<div class="hl"><p><strong>Hasil penting:</strong> Pasukan Indonesia menguasai Yogyakarta selama sekitar enam jam sebelum mundur. Peristiwa ini diberitakan ke luar negeri dan memperkuat posisi Indonesia dalam sidang PBB serta perundingan selanjutnya.</p></div></div>
+
+<div class="card"><h3><i class="ph ph-hands-clapping"></i>C. Dukungan Rakyat terhadap Perjuangan</h3>
+<p>Perjuangan tidak hanya dilakukan tentara. Rakyat berperan penting menjaga keberlangsungan perlawanan.</p>
+<ul><li>Memberikan makanan, tempat berlindung, dan kebutuhan para pejuang.</li><li>Membantu menjaga komunikasi dan menyampaikan informasi.</li><li>Menjadi pemandu, kurir, dan pengamat pergerakan pasukan Belanda.</li><li>Mengelola dapur umum serta mendukung perawatan prajurit yang sakit atau terluka.</li></ul></div>
+
+<div class="card"><h3><i class="ph ph-flag-banner"></i>D. Akhir Pertempuran</h3>
+<p>Setelah Roem-Royen, Belanda menarik pasukan dari Yogyakarta pada akhir Juni 1949 dan pemerintah RI kembali ke kota itu pada Juli 1949. Gencatan senjata antara Indonesia dan Belanda diumumkan pada Agustus 1949, membuka jalan bagi KMB.</p></div>
+</div>
+</div>
+</section>
+
+<!-- KRONOLOGI -->
+<section id="kronologi" class="sec">
+<div class="wrap">
+<div class="eyebrow">Ruang Pamer V &bull; Garis Waktu</div>
+<h2>Kronologi <em>Peristiwa</em></h2>
+<p class="intro">Rangkaian peristiwa penting dari serangan Belanda hingga pengakuan kedaulatan.</p>
+<ul class="tl">
+<li class="r"><time>18 Desember 1948</time><h3>Belanda Menyatakan Tidak Terikat Renville</h3><p>Dr. L.J.M. Beel mengumumkan secara sepihak bahwa Belanda tidak lagi terikat gencatan senjata.</p></li>
+<li class="r"><time>19 Desember 1948</time><h3>Operatie Kraai &amp; Jatuhnya Yogyakarta</h3><p>Pasukan lintas udara menguasai Maguwo dan memasuki kota. Soekarno, Hatta, dan para menteri ditawan. Sudirman meninggalkan kota untuk bergerilya.</p></li>
+<li><time>22 Desember 1948</time><h3>PDRI Dibentuk</h3><p>Sjafruddin Prawiranegara memimpin pemerintahan darurat di Sumatra Barat.</p></li>
+<li><time>Desember 1948 – Februari 1949</time><h3>Gerilya Semesta</h3><p>Satuan TNI membentuk kantong-kantong gerilya dan memutus jalur logistik Belanda.</p></li>
+<li><time>28 Januari 1949</time><h3>Resolusi 67 Dewan Keamanan PBB</h3><p>Menyerukan penghentian permusuhan dan pemulihan pemerintahan Republik di Yogyakarta.</p></li>
+<li class="r"><time>1 Maret 1949</time><h3>Serangan Umum 1 Maret</h3><p>TNI menguasai Yogyakarta sekitar enam jam, membuktikan bahwa Republik belum runtuh.</p></li>
+<li><time>7 Mei 1949</time><h3>Persetujuan Roem-Royen</h3><p>Dasar kembalinya pemerintah RI ke Yogyakarta dan jalan menuju KMB.</p></li>
+<li><time>Juni – Juli 1949</time><h3>Belanda Mundur, Pemimpin Kembali</h3><p>Pasukan Belanda keluar dari Yogyakarta, Soekarno dan Hatta kembali pada 6 Juli, dan PDRI menyerahkan mandat pada 13 Juli.</p></li>
+<li><time>23 Agustus – 2 November 1949</time><h3>Konferensi Meja Bundar</h3><p>Disepakati penyerahan kedaulatan kepada RIS di Den Haag.</p></li>
+<li><time>27 Desember 1949</time><h3>Pengakuan Kedaulatan</h3><p>Belanda secara resmi menyerahkan kedaulatan kepada Republik Indonesia Serikat.</p></li>
+</ul>
+</div>
+</section>
+
+<!-- TOKOH -->
+<section id="tokoh" class="sec alt">
+<div class="wrap">
+<div class="eyebrow">Direktori</div>
+<h2>Tokoh <em>Kunci</em></h2>
+<p class="intro">Para pelaku utama dari kedua belah pihak.</p>
+<div class="grid g4">
+<div class="card pp"><small>Presiden RI</small><h3>Soekarno</h3><p>Ditawan Belanda dan diasingkan ke Sumatra lalu Bangka, setelah memberi mandat kepada PDRI.</p></div>
+<div class="card pp"><small>Wakil Presiden RI</small><h3>Mohammad Hatta</h3><p>Ditawan bersama Soekarno; kemudian memimpin delegasi Indonesia dalam KMB.</p></div>
+<div class="card pp"><small>Panglima Besar TNI</small><h3>Jenderal Sudirman</h3><p>Memimpin gerilya dalam kondisi sakit dan menjadi simbol perlawanan TNI.</p></div>
+<div class="card pp"><small>Ketua PDRI</small><h3>Sjafruddin Prawiranegara</h3><p>Memimpin pemerintahan darurat di Sumatra dan menjaga kesinambungan Republik.</p></div>
+<div class="card pp"><small>Raja Yogyakarta</small><h3>Sri Sultan HB IX</h3><p>Mendukung Republik dan berperan dalam gagasan Serangan Umum 1 Maret.</p></div>
+<div class="card pp"><small>Komandan Lapangan</small><h3>Letkol Soeharto</h3><p>Memimpin pasukan dalam Serangan Umum 1 Maret 1949 sebagai Komandan Wehrkreise III.</p></div>
+<div class="card pp"><small>Diplomat RI</small><h3>Mohammad Roem</h3><p>Ketua delegasi Indonesia dalam perundingan Roem-Royen, 7 Mei 1949.</p></div>
+<div class="card pp cr"><small>Pihak Belanda</small><h3>Spoor, Beel &amp; van Roijen</h3><p>Letjen S.H. Spoor (panglima militer), Dr. L.J.M. Beel (Wakil Tinggi Mahkota), dan J.H. van Roijen (delegasi Roem-Royen).</p></div>
+</div>
+</div>
+</section>
+
+<!-- DAMPAK -->
+<section id="dampak" class="sec">
+<div class="wrap">
+<div class="eyebrow">Refleksi</div>
+<h2>Dampak &amp; <em>Makna Sejarah</em></h2>
+<div class="grid g2" style="margin-top:30px">
+<div class="card"><h3>Dampak Bagi Indonesia</h3><ul><li>Kedaulatan Republik semakin diakui dunia internasional.</li><li>Persatuan antara pemerintah, TNI, dan rakyat menguat.</li><li>PDRI menjadi bukti kesinambungan negara.</li><li>Jalan menuju pengakuan kedaulatan melalui KMB terbuka.</li></ul></div>
+<div class="card"><h3>Dampak Bagi Belanda</h3><ul><li>Dikecam dunia internasional dan kehilangan dukungan politik.</li><li>Menghadapi tekanan PBB dan Amerika Serikat.</li><li>Gagal menghancurkan Republik dan perlawanan TNI.</li><li>Terpaksa kembali ke meja perundingan.</li></ul></div>
+</div>
+<div class="hl"><p><strong>Kesimpulan:</strong> Agresi Militer Belanda II menunjukkan bahwa kemerdekaan Indonesia dipertahankan dengan dua cara yang saling menguat: perlawanan bersenjata (gerilya dan Serangan Umum 1 Maret) dan diplomasi (PDRI, PBB, Roem-Royen, KMB). Keduanya didukung rakyat dan berujung pada pengakuan kedaulatan pada 27 Desember 1949.</p></div>
+</div>
+</section>
+
+<!-- REFERENSI -->
+<section id="referensi" class="sec alt" style="border-bottom:0">
+<div class="wrap" style="max-width:860px">
+<div class="eyebrow">Daftar Pustaka</div>
+<h2>Referensi</h2>
+<ul style="margin-top:24px;font-size:14px;line-height:1.8">
+<li>Ricklefs, M.C. <em>A History of Modern Indonesia since c. 1200</em>. Stanford University Press.</li>
+<li>Reid, Anthony. <em>The Indonesian National Revolution 1945–1950</em>. Longman.</li>
+<li>Kahin, George McT. <em>Nationalism and Revolution in Indonesia</em>. Cornell University Press.</li>
+<li>Poesponegoro, M.D. &amp; Notosusanto, N. <em>Sejarah Nasional Indonesia</em>, Jilid VI. Balai Pustaka.</li>
+<li>Foto arsip: Wikimedia Commons, Picryl, ANTARA FOTO/IPPHOS, dan Pikiran Rakyat.</li>
+</ul>
+</div>
+</section>
+</main>
+
+<footer><div class="wrap">Pameran Virtual Galeri Sejarah RI &bull; <strong>Agresi Militer Belanda II</strong> (1948–1949)</div></footer>
+
+<div id="lb" role="dialog" aria-modal="true" aria-label="Pratinjau foto"><button id="lbx" type="button" aria-label="Tutup">&times;</button><figure><img id="lbi" alt=""><figcaption id="lbc"></figcaption></figure></div>
+
+<script>
+/* ====== EDIT PROFIL DI SINI ====== */
+var PROFILE = {
+  name: "Nama Kamu",        // ganti dengan namamu
+  semester: "Semester 1",   // ganti dengan semestermu
+  photo: ""                 // opsional: link foto default (kosongkan untuk ikon bawaan)
+};
+/* ================================== */
+(function(){
+var $=function(i){return document.getElementById(i)};
+var DEF='data:image/svg+xml;utf8,'+encodeURIComponent('<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100"><rect width="100" height="100" fill="#24211E"/><circle cx="50" cy="38" r="18" fill="#C5A059"/><path d="M14 92c4-26 22-34 36-34s32 8 36 34z" fill="#C5A059"/></svg>');
+var KEY='profil_foto_url';
+
+/* Profil */
+$('nm-s').textContent=PROFILE.name.split(' ')[0];
+$('nm-l').textContent=PROFILE.name;
+$('sm-l').textContent=PROFILE.semester;
+function setPhoto(url,msg){
+  [$('av-s'),$('av-l')].forEach(function(im){im.src=url||DEF});
+  if(msg!==undefined)$('pmsg').textContent=msg;
+}
+['av-s','av-l'].forEach(function(id){$(id).addEventListener('error',function(){
+  if(this.src!==DEF){setPhoto('', 'Link gambar tidak bisa dimuat. Coba link lain.');}
+});});
+var saved='';try{saved=localStorage.getItem(KEY)||''}catch(e){}
+setPhoto(saved||PROFILE.photo);
+$('purl').value=saved;
+
+var pop=$('pop'),pb=$('pbtn');
+function togglePop(o){pop.classList.toggle('open',o);pb.setAttribute('aria-expanded',o)}
+pb.addEventListener('click',function(e){e.stopPropagation();togglePop(!pop.classList.contains('open'))});
+pop.addEventListener('click',function(e){e.stopPropagation()});
+document.addEventListener('click',function(){togglePop(false)});
+$('papply').addEventListener('click',function(){
+  var u=$('purl').value.trim();
+  if(!/^(https?:\/\/|data:image\/)/i.test(u)){$('pmsg').textContent='Masukkan link gambar yang diawali https://';return}
+  setPhoto(u,'Foto diperbarui.');
+  try{localStorage.setItem(KEY,u)}catch(e){}
+});
+$('purl').addEventListener('keydown',function(e){if(e.key==='Enter')$('papply').click()});
+$('preset').addEventListener('click',function(){
+  $('purl').value='';setPhoto(PROFILE.photo,'Foto dikembalikan ke bawaan.');
+  try{localStorage.removeItem(KEY)}catch(e){}
+});
+
+/* Menu mobile */
+var nav=$('nav'),mb=$('mbtn');
+mb.addEventListener('click',function(){var o=nav.classList.toggle('open');mb.setAttribute('aria-expanded',o)});
+nav.querySelectorAll('a').forEach(function(a){a.addEventListener('click',function(){nav.classList.remove('open');mb.setAttribute('aria-expanded','false')})});
+
+/* Gambar cadangan jika gagal dimuat */
+document.querySelectorAll('img.hi').forEach(function(im){im.addEventListener('error',function(){
+  this.onerror=null;this.src='https://placehold.co/800x600/181614/C5A059?text=Arsip+Foto';
+},{once:true})});
+
+/* Lightbox */
+var lb=$('lb'),last=null;
+function openLb(f){var im=f.querySelector('img'),c=f.querySelector('figcaption');
+  $('lbi').src=im.currentSrc||im.src;$('lbi').alt=im.alt;$('lbc').textContent=c?c.textContent:'';
+  last=document.activeElement;lb.classList.add('open');document.body.style.overflow='hidden';$('lbx').focus()}
+function closeLb(){lb.classList.remove('open');document.body.style.overflow='';if(last)last.focus()}
+document.querySelectorAll('[data-lb]').forEach(function(f){
+  f.addEventListener('click',function(){openLb(f)});
+  f.addEventListener('keydown',function(e){if(e.key==='Enter'||e.key===' '){e.preventDefault();openLb(f)}});
+});
+$('lbx').addEventListener('click',closeLb);
+lb.addEventListener('click',function(e){if(e.target===lb)closeLb()});
+document.addEventListener('keydown',function(e){if(e.key==='Escape'){if(lb.classList.contains('open'))closeLb();togglePop(false)}});
+})();
+</script>
+</body>
+</html>
