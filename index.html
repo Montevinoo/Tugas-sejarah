@@ -390,10 +390,46 @@ footer strong{color:var(--gold)}
 var PROFILE = {
   name: "King Montevino Elang Biru Al Jabbar",        // ganti dengan namamu
   semester: "XI TEK 2",   // ganti dengan semestermu
-  photo: "https://i.ibb.co.com/3Yks4kYP/IMG-20261206-212649.jpg"                 // opsion foto default (kosongkan untuk ikon bawaan)
+  photo: "https://i.ibb.co.com/3Yks4kYP/IMG-20261206-212649.jpg"                 // opsional: link foto default (kosongkan untuk ikon bawaan)
 };
 /* ================================== */
-/* taruh bawah sini yang di cut
+(function(){
+var $=function(i){return document.getElementById(i)};
+var DEF='data:image/svg+xml;utf8,'+encodeURIComponent('<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100"><rect width="100" height="100" fill="#24211E"/><circle cx="50" cy="38" r="18" fill="#C5A059"/><path d="M14 92c4-26 22-34 36-34s32 8 36 34z" fill="#C5A059"/></svg>');
+var KEY='profil_foto_url';
+
+/* Profil */
+$('nm-s').textContent=PROFILE.name.split(' ')[0];
+$('nm-l').textContent=PROFILE.name;
+$('sm-l').textContent=PROFILE.semester;
+function setPhoto(url,msg){
+  [$('av-s'),$('av-l')].forEach(function(im){im.src=url||DEF});
+  if(msg!==undefined)$('pmsg').textContent=msg;
+}
+['av-s','av-l'].forEach(function(id){$(id).addEventListener('error',function(){
+  if(this.src!==DEF){setPhoto('', 'Link gambar tidak bisa dimuat. Coba link lain.');}
+});});
+var saved='';try{saved=localStorage.getItem(KEY)||''}catch(e){}
+setPhoto(saved||PROFILE.photo);
+$('purl').value=saved;
+
+var pop=$('pop'),pb=$('pbtn');
+function togglePop(o){pop.classList.toggle('open',o);pb.setAttribute('aria-expanded',o)}
+pb.addEventListener('click',function(e){e.stopPropagation();togglePop(!pop.classList.contains('open'))});
+pop.addEventListener('click',function(e){e.stopPropagation()});
+document.addEventListener('click',function(){togglePop(false)});
+$('papply').addEventListener('click',function(){
+  var u=$('purl').value.trim();
+  if(!/^(https?:\/\/|data:image\/)/i.test(u)){$('pmsg').textContent='Masukkan link gambar yang diawali https://';return}
+  setPhoto(u,'Foto diperbarui.');
+  try{localStorage.setItem(KEY,u)}catch(e){}
+});
+$('purl').addEventListener('keydown',function(e){if(e.key==='Enter')$('papply').click()});
+$('preset').addEventListener('click',function(){
+  $('purl').value='';setPhoto(PROFILE.photo,'Foto dikembalikan ke bawaan.');
+  try{localStorage.removeItem(KEY)}catch(e){}
+});
+
 /* Menu mobile */
 var nav=$('nav'),mb=$('mbtn');
 mb.addEventListener('click',function(){var o=nav.classList.toggle('open');mb.setAttribute('aria-expanded',o)});
